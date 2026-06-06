@@ -234,6 +234,14 @@ python -c "import secrets; print(secrets.token_hex(32))"
 # Then:
 docker compose up -d --build
 ```
+## Screenshots
+
+![Dashboard](Screenshots/FIN%201.png)
+
+![Analytics](Screenshots/FIN%202.png)
+
+![AI Advisor](Screenshots/FIN%203.png)
+
 
 ### Scaling
 
